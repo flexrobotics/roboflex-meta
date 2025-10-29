@@ -1,5 +1,12 @@
 # RoboFlex (flexrobotics)
 
+## roboflex-meta
+
+This repository contains the **machine-readable manifest** (`repos.json`) describing all RoboFlex components under [flexrobotics](https://github.com/flexrobotics).
+
+Used by documentation tools, LLMs, and automation scripts to understand the structure of the RoboFlex ecosystem.
+
+
 > **Lightweight, dynamic, and distributed robotics middleware.**  
 > Build computation graphs that connect sensors, processors, and actuators across processes, languages, and networks.
 
