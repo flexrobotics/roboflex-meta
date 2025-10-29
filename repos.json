@@ -1,0 +1,202 @@
+{
+    "org": "flexrobotics",
+    "about": "RoboFlex robotics middleware and ecosystem (C++ core with Python bindings; dynamic messages via FlexBuffers; graphs configurable in Python or C++).",
+    "last_updated": "2025-10-28",
+    "entrypoints": {
+      "core_repo": "https://github.com/flexrobotics/roboflex",
+      "examples_repo": "https://github.com/flexrobotics/roboflex_examples",
+      "org_profile_readme": "https://github.com/flexrobotics/.github/blob/main/profile/README.md",
+      "message_spec": "https://github.com/flexrobotics/roboflex/blob/main/docs/MESSAGEFORMAT.md"
+    },
+    "packages": {
+      "pypi": ["roboflex", "roboflex.realsense"]
+    },
+    "repos": [
+      {
+        "name": "roboflex",
+        "repo_url": "https://github.com/flexrobotics/roboflex",
+        "kind": "core",
+        "category": "core",
+        "lang": ["C++", "Python"],
+        "status": "active",
+        "private": false,
+        "topics": ["robotics", "middleware", "nodes", "messages", "flexbuffers", "python-bindings"],
+        "relations": { "provides": ["node-api", "message-api"] }
+      },
+      {
+        "name": "roboflex_examples",
+        "repo_url": "https://github.com/flexrobotics/roboflex_examples",
+        "kind": "examples",
+        "category": "examples",
+        "lang": ["C++", "Python"],
+        "status": "stable",
+        "private": false,
+        "topics": ["examples", "demos"],
+        "relations": { "depends_on": ["roboflex"] }
+      },
+      {
+        "name": "roboflex_audio_alsa",
+        "repo_url": "https://github.com/flexrobotics/roboflex_audio_alsa",
+        "kind": "sensor",
+        "category": "sensors",
+        "lang": ["C++", "Python"],
+        "status": "active",
+        "private": false,
+        "topics": ["audio", "alsa", "sensor"],
+        "relations": { "depends_on": ["roboflex"] }
+      },
+      {
+        "name": "roboflex_audio_sdl",
+        "repo_url": "https://github.com/flexrobotics/roboflex_audio_sdl",
+        "kind": "sensor",
+        "category": "sensors",
+        "lang": ["C++", "Python"],
+        "status": "active",
+        "private": false,
+        "topics": ["audio", "sdl2", "sensor"],
+        "relations": { "depends_on": ["roboflex"] }
+      },
+      {
+        "name": "roboflex_realsense",
+        "repo_url": "https://github.com/flexrobotics/roboflex_realsense",
+        "kind": "sensor",
+        "category": "sensors",
+        "lang": ["C++", "Python"],
+        "status": "active",
+        "private": false,
+        "topics": ["realsense2", "rgbd", "sensor"],
+        "relations": { "depends_on": ["roboflex"] }
+      },
+      {
+        "name": "roboflex_webcam_gst",
+        "repo_url": "https://github.com/flexrobotics/roboflex_webcam_gst",
+        "kind": "sensor",
+        "category": "sensors",
+        "lang": ["C++", "Python"],
+        "status": "active",
+        "private": true,
+        "topics": ["webcam", "gstreamer", "sensor"],
+        "relations": { "depends_on": ["roboflex"] }
+      },
+      {
+        "name": "roboflex_webcamuvc",
+        "repo_url": "https://github.com/flexrobotics/roboflex_webcamuvc",
+        "kind": "sensor",
+        "category": "sensors",
+        "lang": ["C++", "Python"],
+        "status": "active",
+        "private": false,
+        "topics": ["webcam", "uvc", "sensor"],
+        "relations": { "depends_on": ["roboflex"] }
+      },
+      {
+        "name": "roboflex_dvs",
+        "repo_url": "https://github.com/flexrobotics/roboflex_dvs",
+        "kind": "sensor",
+        "category": "sensors",
+        "lang": ["C++", "Python"],
+        "status": "stable",
+        "private": false,
+        "topics": ["dvs", "event-camera", "sensor"],
+        "relations": { "depends_on": ["roboflex"] }
+      },
+      {
+        "name": "roboflex_visualization",
+        "repo_url": "https://github.com/flexrobotics/roboflex_visualization",
+        "kind": "viz",
+        "category": "visualization",
+        "lang": ["C++", "Python"],
+        "status": "stable",
+        "private": false,
+        "topics": ["sdl2", "visualization", "rgb", "depth"],
+        "relations": { "depends_on": ["roboflex"] }
+      },
+      {
+        "name": "roboflex_imgui",
+        "repo_url": "https://github.com/flexrobotics/roboflex_imgui",
+        "kind": "viz",
+        "category": "visualization",
+        "lang": ["C++", "Python"],
+        "status": "stable",
+        "private": false,
+        "topics": ["imgui", "implot", "visualization"],
+        "relations": { "depends_on": ["roboflex"] }
+      },
+      {
+        "name": "roboflex_dynamixel",
+        "repo_url": "https://github.com/flexrobotics/roboflex_dynamixel",
+        "kind": "actuator",
+        "category": "actuators",
+        "lang": ["C++", "Python"],
+        "status": "active",
+        "private": false,
+        "topics": ["dynamixel", "actuator"],
+        "relations": { "depends_on": ["roboflex"] }
+      },
+      {
+        "name": "roboflex_transport_zmq",
+        "repo_url": "https://github.com/flexrobotics/roboflex_transport_zmq",
+        "kind": "transport",
+        "category": "transports",
+        "lang": ["C++", "Python"],
+        "status": "active",
+        "private": false,
+        "topics": ["zmq", "transport", "pubsub"],
+        "relations": { "depends_on": ["roboflex"] }
+      },
+      {
+        "name": "roboflex_transport_mqtt",
+        "repo_url": "https://github.com/flexrobotics/roboflex_transport_mqtt",
+        "kind": "transport",
+        "category": "transports",
+        "lang": ["C++", "Python"],
+        "status": "active",
+        "private": false,
+        "topics": ["mqtt", "transport", "pubsub"],
+        "relations": { "depends_on": ["roboflex"] }
+      },
+      {
+        "name": "roboflex_util_jpeg",
+        "repo_url": "https://github.com/flexrobotics/roboflex_util_jpeg",
+        "kind": "util",
+        "category": "utilities",
+        "lang": ["C++", "Python"],
+        "status": "stable",
+        "private": false,
+        "topics": ["jpeg", "image", "codec"],
+        "relations": { "depends_on": ["roboflex"] }
+      },
+      {
+        "name": "roboflex_util_png",
+        "repo_url": "https://github.com/flexrobotics/roboflex_util_png",
+        "kind": "util",
+        "category": "utilities",
+        "lang": ["C++", "Python"],
+        "status": "stable",
+        "private": false,
+        "topics": ["png", "image", "codec"],
+        "relations": { "depends_on": ["roboflex"] }
+      },
+      {
+        "name": "roboflex_profiler",
+        "repo_url": "https://github.com/flexrobotics/roboflex_profiler",
+        "kind": "tool",
+        "category": "utilities",
+        "lang": ["C++", "Python"],
+        "status": "stable",
+        "private": false,
+        "topics": ["profiler", "graph", "performance"],
+        "relations": { "depends_on": ["roboflex"] }
+      },
+      {
+        "name": ".github",
+        "repo_url": "https://github.com/flexrobotics/.github",
+        "kind": "meta",
+        "category": "meta",
+        "lang": ["YAML"],
+        "status": "active",
+        "private": false,
+        "topics": ["org-profile", "workflows"]
+      }
+    ]
+  }
